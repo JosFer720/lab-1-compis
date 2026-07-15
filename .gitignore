@@ -1,0 +1,7 @@
+configs
+program/__pycache__
+program/*.interp
+program/*.tokens
+program/MiniLangLexer.py
+program/MiniLangParser.py
+program/MiniLangListener.py
